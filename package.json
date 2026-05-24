@@ -1,0 +1,16 @@
+{
+  "name": "helix-landing",
+  "version": "1.0.0",
+  "description": "Helix — The AI Operations Platform (static marketing site, precompiled React)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node serve.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.2",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}
